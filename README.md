@@ -73,9 +73,17 @@ pip install rerunner && rerunner setup --clients claude,cursor,codex,windsurf,cl
 
 <div align="center">
 
-[![Tech Stack](https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,fastapi,flask,nextjs,postgres,supabase,docker,kubernetes,githubactions,jenkins,prometheus,grafana,aws,git,pytest&perline=10)](https://skillicons.dev)
+[![Tech Stack](https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,fastapi,flask,nextjs,postgres,supabase,docker,kubernetes,githubactions,jenkins,prometheus,grafana,aws,git,java,linux&perline=10)](https://skillicons.dev)
 
-`XGBoost` · `LightGBM` · `CatBoost` · `MLflow` · `DVC` · `ChromaDB` · `Hybrid RAG` · `OpenTelemetry` · `MCP`
+![XGBoost](https://img.shields.io/badge/XGBoost-242938?style=flat-square&logo=xgboost&logoColor=EC4E20)
+![LightGBM](https://img.shields.io/badge/LightGBM-242938?style=flat-square&color=242938)
+![CatBoost](https://img.shields.io/badge/CatBoost-242938?style=flat-square&color=242938)
+![MLflow](https://img.shields.io/badge/MLflow-242938?style=flat-square&logo=mlflow&logoColor=0194E2)
+![DVC](https://img.shields.io/badge/DVC-242938?style=flat-square&logo=dvc&logoColor=945DD6)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-242938?style=flat-square&color=242938)
+![Hybrid RAG](https://img.shields.io/badge/Hybrid_RAG-242938?style=flat-square&color=242938)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-242938?style=flat-square&logo=opentelemetry&logoColor=F5A800)
+![MCP](https://img.shields.io/badge/MCP-242938?style=flat-square&color=242938)
 
 </div>
 
