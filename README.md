@@ -19,12 +19,13 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 Final-year **CSE (AI & ML)** student at **Vel Tech, Chennai**, focused on **production ML pipelines, MLOps, LLM tooling, and full-stack AI systems**.
+- 🎓 Final-year **B.Tech CSE (AI & Data Science)** student at **Vel Tech, Chennai** (CGPA: **7.97/10.0**), targeting **Data Science & MLOps** roles — completed two internships (**AI & Embedded Systems Intern @ AICTE IDEA Lab**; **Data Scientist Intern @ RINEX Technologies**) building end-to-end ML/MLOps pipelines, bilingual hybrid RAG systems, and AI-agent evaluation tools.
 - 📼 **Author & Maintainer of [`rerunner`](https://github.com/aakash1552005/rerunner)** ([PyPI v0.3.9](https://pypi.org/project/rerunner/) · [GitHub Marketplace](https://github.com/marketplace/actions/rerunner-ci-replay-cost-reporter)) — Deterministic record-and-replay flight recorder for LLMs & AI agents (`$0` offline CI replay).
 - 🌐 **Open Source (13 Merged Upstream PRs)**: **`kedro-plugins`** (10 merged: [#1566](https://github.com/kedro-org/kedro-plugins/pull/1566), [#1564](https://github.com/kedro-org/kedro-plugins/pull/1564), [#1561](https://github.com/kedro-org/kedro-plugins/pull/1561), [#1560](https://github.com/kedro-org/kedro-plugins/pull/1560), [#1546](https://github.com/kedro-org/kedro-plugins/pull/1546), [#1543](https://github.com/kedro-org/kedro-plugins/pull/1543), [#1539](https://github.com/kedro-org/kedro-plugins/pull/1539), [#1538](https://github.com/kedro-org/kedro-plugins/pull/1538), [#1536](https://github.com/kedro-org/kedro-plugins/pull/1536), [#1532](https://github.com/kedro-org/kedro-plugins/pull/1532)) · **`sktime`** (2 merged: [#11701](https://github.com/sktime/sktime/pull/11701), [#11445](https://github.com/sktime/sktime/pull/11445)) · **`zenml`** (1 merged: [#5432](https://github.com/zenml-io/zenml/pull/5432)) · **`litellm`** (credited in merged [#55158](https://github.com/BerriAI/litellm/pull/55158)).
   - *Also actively contributing and reviewing PRs across* `strawberry-graphql`, `morluto/rea`, `Arize-ai/phoenix`, `huggingface/datasets`, `ag2ai/ag2`, `kedro-viz`, `cleanlab`, `Flagsmith`, `cognee`, `mteb`, `pipeshub-ai`, and `corsair` *(details below)*.
-- 🏆 **Kaggle**: Active ML competitor & notebook author — building reproducible tabular, NLP, and computer vision pipelines.
-- 🚀 **Published Research**: Engineered the **Smart Child Nutrition Deficiency Tracking System**, deployed across 10 districts and **published in [IEEE Xplore (ICACT 2026)](https://ieeexplore.ieee.org/abstract/document/11748707)** ([DOI](https://doi.org/10.1109/ICACT70625.2026.11748707)).
+- 🏆 **Kaggle Spaceship Titanic**: **Ranked 314 / 2,432 (Top 13% globally)** with a **0.8094 test score** using 5-Fold Stratified LightGBM + CatBoost ensembling.
+- 🚀 **IEEE Publication (ICACT 2026)**: Published *"Smart Public Nutrition Deficiency Tracking System: A Cloud-Based AI Platform for Child Malnutrition Surveillance"* ([IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11748707) · [DOI](https://doi.org/10.1109/ICACT70625.2026.11748707)) — soft-voting ensemble reaching 86.4% risk accuracy (70% high-risk recall), load-tested at 500 req/s with 0% failures.
+- 📜 **Certifications**: Databricks *Generative AI Fundamentals* · Microsoft *Azure AI & Power BI Data Analysis* · RapidMiner (Altair) *Data Engineering Master*.
 - 📍 Chennai, India · 📬 `aakash1552005@gmail.com`
 
 ---
