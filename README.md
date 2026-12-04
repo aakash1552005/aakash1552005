@@ -73,7 +73,7 @@ pip install rerunner && rerunner setup --clients claude,cursor,codex,windsurf,cl
 
 <div align="center">
 
-[![Tech Stack](https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,fastapi,flask,nextjs,postgres,supabase,docker,kubernetes,githubactions,jenkins,prometheus,grafana,aws,git,java,linux&perline=10)](https://skillicons.dev)
+[![Tech Stack](https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,fastapi,flask,nextjs,postgres,supabase,docker,kubernetes,githubactions,jenkins,prometheus,grafana,aws,git,js,ts&perline=10)](https://skillicons.dev)
 
 ![XGBoost](https://img.shields.io/badge/XGBoost-242938?style=flat-square&logo=xgboost&logoColor=EC4E20)
 ![LightGBM](https://img.shields.io/badge/LightGBM-242938?style=flat-square&color=242938)
