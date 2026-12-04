@@ -2,17 +2,15 @@
 
 # Hi there, I'm Aakash S S 👋
 
-### 🤖 AI & Machine Learning Engineer · Full-Stack ML Builder · Open-Source Contributor
+### Machine Learning & MLOps Engineer · LLM Tooling Maintainer · Open-Source Contributor
 
-**CSE Student @ Vel Tech, Chennai**
+**B.Tech CSE (AI & Data Science) · Vel Tech, Chennai**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aakash-s-s-88b91a301)
 &nbsp;&nbsp;
 [![Portfolio](https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=vercel&logoColor=white)](https://aakash1552005.github.io/)
 &nbsp;&nbsp;
 [![Gmail](https://img.shields.io/badge/Gmail-0A101F?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:aakash1552005@gmail.com)
-&nbsp;&nbsp;
-[![LeetCode](https://img.shields.io/badge/LeetCode-0A101F?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Aakash_1528/)
 </div>
 
 ---
