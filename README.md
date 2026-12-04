@@ -20,7 +20,7 @@
 ## 🧑‍💻 About Me
 
 - 🎓 Computer Science Engineering student at **Vel Tech, Chennai**, specializing in **AI, Machine Learning, and MLOps**.
-- 📼 **Author & Maintainer of [`rerunner`](https://github.com/aakash1552005/rerunner)** ([PyPI v0.3.8](https://pypi.org/project/rerunner/) · [GitHub Marketplace](https://github.com/marketplace/actions/rerunner-ci-replay-cost-reporter)) — Deterministic record-and-replay engine for offline testing and debugging of LLMs and AI agents ($0 CI spend).
+- 📼 **Author & Maintainer of [`rerunner`](https://github.com/aakash1552005/rerunner)** ([PyPI v0.3.9](https://pypi.org/project/rerunner/) · [GitHub Marketplace](https://github.com/marketplace/actions/rerunner-ci-replay-cost-reporter)) — Deterministic record-and-replay engine for offline testing and debugging of LLMs and AI agents ($0 CI spend).
 - 🌐 **Open Source Contributor**:
   - **`kedro-plugins`**: **10 merged PRs** ([#1566](https://github.com/kedro-org/kedro-plugins/pull/1566), [#1532](https://github.com/kedro-org/kedro-plugins/pull/1532), [#1536](https://github.com/kedro-org/kedro-plugins/pull/1536), [#1538](https://github.com/kedro-org/kedro-plugins/pull/1538), [#1539](https://github.com/kedro-org/kedro-plugins/pull/1539), [#1543](https://github.com/kedro-org/kedro-plugins/pull/1543), [#1546](https://github.com/kedro-org/kedro-plugins/pull/1546), [#1560](https://github.com/kedro-org/kedro-plugins/pull/1560), [#1561](https://github.com/kedro-org/kedro-plugins/pull/1561), [#1564](https://github.com/kedro-org/kedro-plugins/pull/1564)), plus **PR [#1553](https://github.com/kedro-org/kedro-plugins/pull/1553) under maintainer review**.
   - **`sktime`**: **2 merged PRs** ([#11701](https://github.com/sktime/sktime/pull/11701) by @fkiraly, [#11445](https://github.com/sktime/sktime/pull/11445)) + **4 active PRs** ([#11742](https://github.com/sktime/sktime/pull/11742), [#11657](https://github.com/sktime/sktime/pull/11657), [#11730](https://github.com/sktime/sktime/pull/11730), [#11448](https://github.com/sktime/sktime/pull/11448)).
@@ -34,7 +34,7 @@
 
 ---
 
-## 📦 Featured Project: `rerunner` (v0.3.8)
+## 📦 Featured Project: `rerunner` (v0.3.9)
 
 <div align="center">
 
