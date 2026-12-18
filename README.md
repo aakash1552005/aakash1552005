@@ -18,7 +18,7 @@
 ## 🧑‍💻 About Me
 
 - 🎓 Final-year **CSE (AI & Data Science)** student at **Vel Tech, Chennai**, focused on **production ML pipelines, MLOps, LLM tooling, and full-stack AI systems**.
-- 📼 **Author & Maintainer of [`rerunner`](https://github.com/aakash1552005/rerunner)** ([GitHub Release v0.3.12](https://github.com/aakash1552005/rerunner/releases/tag/v0.3.12) · [PyPI](https://pypi.org/project/rerunner/) · [GitHub Marketplace](https://github.com/marketplace/actions/rerunner-ci-replay-cost-reporter)) — Deterministic record-and-replay flight recorder for LLMs & AI agents (`$0` offline CI replay).
+- 📼 **Author & Maintainer of [`rerunner`](https://github.com/aakash1552005/rerunner)** ([GitHub Release v0.3.13](https://github.com/aakash1552005/rerunner/releases/tag/v0.3.13) · [PyPI](https://pypi.org/project/rerunner/) · [GitHub Marketplace](https://github.com/marketplace/actions/rerunner-ci-replay-cost-reporter)) — Deterministic record-and-replay flight recorder for LLMs & AI agents (`$0` offline CI replay).
 - 🌐 **Open Source (16 Merged Upstream PRs · 41 Total Merged PRs on GitHub)**: **`kedro-plugins`** (10 merged: [#1566](https://github.com/kedro-org/kedro-plugins/pull/1566), [#1564](https://github.com/kedro-org/kedro-plugins/pull/1564), [#1561](https://github.com/kedro-org/kedro-plugins/pull/1561), [#1560](https://github.com/kedro-org/kedro-plugins/pull/1560), [#1546](https://github.com/kedro-org/kedro-plugins/pull/1546), [#1543](https://github.com/kedro-org/kedro-plugins/pull/1543), [#1539](https://github.com/kedro-org/kedro-plugins/pull/1539), [#1538](https://github.com/kedro-org/kedro-plugins/pull/1538), [#1536](https://github.com/kedro-org/kedro-plugins/pull/1536), [#1532](https://github.com/kedro-org/kedro-plugins/pull/1532)) · **`morluto/rea`** (2 merged: [#15793](https://github.com/morluto/rea/pull/15793), [#15553](https://github.com/morluto/rea/pull/15553)) · **`sktime`** (2 merged: [#11701](https://github.com/sktime/sktime/pull/11701), [#11445](https://github.com/sktime/sktime/pull/11445)) · **`strawberry`** (1 merged: [#4847](https://github.com/strawberry-graphql/strawberry/pull/4847)) · **`zenml`** (1 merged: [#5432](https://github.com/zenml-io/zenml/pull/5432)) · **`litellm`** (credited in merged [#55158](https://github.com/BerriAI/litellm/pull/55158)) · plus 25 merged PRs across maintained repositories (`rerunner`, `telco-churn-mlops`, profile).
   - *Also actively contributing and reviewing PRs across* `sktime`, `strawberry-graphql`, `zenml`, `cleanlab`, `kedro-viz`, `BerriAI/litellm`, `Arize-ai/phoenix`, `huggingface/datasets`, `huggingface/accelerate`, `ag2ai/ag2`, `kedro-plugins`, `morluto/rea`, `Flagsmith`, `cognee`, `mteb`, `pipeshub-ai`, and `corsair` *(details below)*.
 - 🏆 **Kaggle Spaceship Titanic**: **Ranked 314 / 2,432 (Top 13% globally)** with a **0.8094 test score** using 5-Fold Stratified LightGBM + CatBoost ensembling.
@@ -28,7 +28,7 @@
 
 ---
 
-## 📦 Featured Project: `rerunner` (v0.3.12)
+## 📦 Featured Project: `rerunner` (v0.3.13)
 
 <div align="center">
 
