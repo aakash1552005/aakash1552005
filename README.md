@@ -54,6 +54,14 @@ pip install rerunner && rerunner setup --clients claude,cursor,codex,windsurf,cl
 
 ---
 
+## 📡 Featured Project: `ai-api-monitor` (Live Production)
+
+> **[ai-api-monitor](https://github.com/aakash1552005/ai-api-monitor)** ([Live Dashboard](https://ai-api-monitor.pages.dev/) · [JSON API](https://ai-api-monitor.pages.dev/api/latest.json)) — Unattended `$0` reliability, edge-vs-inference latency, and structured-output drift monitor across **Google Gemini**, **Groq**, and **OpenRouter**, backed by **Neon Postgres**, **GitHub Actions**, and **Cloudflare Pages**.
+
+- Separates network edge time (`edge_ttfb_ms`) from non-empty first-token latency (`ttft_ms`), rejects silent `HTTP 200` JSON corruption / reasoning-token cutoffs, and converts live failures into signed [`rerunner`](https://github.com/aakash1552005/rerunner) CI regression cassettes (`94.68%` test coverage).
+
+---
+
 ## 🌐 Merged Upstream Contributions
 
 > **16 Merged Upstream PRs across 5 external repositories** · **41 Total Merged PRs on GitHub** *(including maintained repositories)*
